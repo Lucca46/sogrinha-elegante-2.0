@@ -1,0 +1,7 @@
+# Git ignore file for Python final project
+
+# ignore all PDF files
+*.pdf
+
+# ignore the specific file gabarito.py
+gabarito.py
