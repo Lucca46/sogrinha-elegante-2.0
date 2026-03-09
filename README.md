@@ -69,4 +69,4 @@ project/
 
 ## Autor
 
-Pedro Lucca
+Pedro Lucca de Freitas Esteves Maciel
